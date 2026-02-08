@@ -1,0 +1,11 @@
+{
+  "$schema": "https://raw.githubusercontent.com/cloudflare/workers-sdk/main/schemas/wrangler.jsonschema.json",
+  "name": "cloudflare-discord-webhook",
+  "main": "src/index.ts",
+  "compatibility_date": "2025-01-24",
+  "compatibility_flags": [],
+  // DISCORD_WEBHOOK_URLを環境変数として設定してください
+  // ローカル開発: .dev.vars ファイルに設定
+  // 本番環境: wrangler secret put DISCORD_WEBHOOK_URL で設定
+  "vars": {}
+}

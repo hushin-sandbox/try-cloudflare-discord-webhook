@@ -1,6 +1,0 @@
-name = "cloudflare-discord-webhook"
-main = "src/index.ts"
-compatibility_date = "2025-01-24"
-
-# DISCORD_WEBHOOK_URLを環境変数として設定してください
-# wrangler secret put DISCORD_WEBHOOK_URL で設定できます

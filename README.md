@@ -41,26 +41,31 @@ pnpm dev
 ## デプロイ
 
 ```bash
-pnpm deploy
+pnpm run deploy
 ```
 
 ## エンドポイント
 
 ### `GET /`
+
 サービスの状態とエンドポイント一覧を返します。
 
 ### `GET /notify`
+
 Discordに通知を送信します。アクセスすると自動的に通知が送られます。
 
 例：
+
 ```bash
 curl https://your-worker.workers.dev/notify
 ```
 
 ### `POST /api/event`
+
 カスタムイベントデータと共にDiscordに通知を送信します。
 
 例：
+
 ```bash
 curl -X POST https://your-worker.workers.dev/api/event \
   -H "Content-Type: application/json" \
@@ -68,9 +73,11 @@ curl -X POST https://your-worker.workers.dev/api/event \
 ```
 
 ### `GET /notify/:message`
+
 カスタムメッセージ付きでDiscordに通知を送信します。
 
 例：
+
 ```bash
 curl https://your-worker.workers.dev/notify/Hello%20from%20API
 ```
@@ -87,7 +94,12 @@ curl https://your-worker.workers.dev/notify/Hello%20from%20API
 
 - [Hono](https://hono.dev/) - 高速で軽量なWebフレームワーク
 - [Cloudflare Workers](https://workers.cloudflare.com/) - エッジコンピューティングプラットフォーム
-- [Wrangler](https://developers.cloudflare.com/workers/wrangler/) - Cloudflare Workers CLI
+- [Wrangler 4](https://developers.cloudflare.com/workers/wrangler/) - Cloudflare Workers CLI（最新版）
+
+## 設定ファイル
+
+- **wrangler.jsonc** - Wrangler 4の設定ファイル（JSONCフォーマット、コメント付き）
+- **.dev.vars** - ローカル開発用の環境変数ファイル
 
 ## ライセンス
 
